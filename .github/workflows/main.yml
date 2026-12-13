@@ -6,7 +6,7 @@ Important account alert
 rdp by Tech sonu v2.txt
 
 100%
-name: RDP
+name: JAANIRDP
 
 on:
   workflow_dispatch:
